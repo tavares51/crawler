@@ -19,24 +19,6 @@ Funcionalidades
 - Estrutura modular para facilitar futuras implementações
 - Testes unitários para garantir que o crawler funcione conforme esperado
 
-Estrutura do Projeto
--------------------
-crawler/
-├── src/                 
-│   ├── __init__.py
-│   ├── crawler.py           # Classe principal do crawler
-│   ├── driver.py            # WebDriver customizado
-│   ├── parser_html.py       # Parser do HTML
-│   └── logger_config.py     # Logger centralizado
-├── tests/                   
-│   ├── __init__.py
-│   └── test_crawler.py      # Testes unitários
-├── logs/                    # Logs gerados
-├── data/                    # Dados retornados
-├── main.py                  # Exemplo de execução
-├── requirements.txt         # Dependências do projeto
-└── README.txt               # Este arquivo
-
 Como Usar
 ----------
 1. Crie e ative um ambiente virtual:
