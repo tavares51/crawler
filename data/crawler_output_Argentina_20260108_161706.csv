@@ -1,0 +1,726 @@
+symbol,name,price
+N NVDA.BA,NVIDIA Corporation,"11,770.00"
+G GOOGL.BA,Alphabet Inc.,"8,610.00"
+A AAPL.BA,Apple Inc.,"19,700.00"
+M MSFT.BA,Microsoft Corporation,"24,400.00"
+B BABA.BA,Alibaba Group Holding Limited,"26,300.00"
+C C.BA,Citigroup Inc.,"61,800.00"
+A AMZN.BA,"Amazon.com, Inc.","2,615.00"
+T TSLA.BA,"Tesla, Inc.","44,200.00"
+T TSM.BA,Taiwan Semiconductor Manufacturing Company Limited,"53,925.00"
+B BRKB.BA,Berkshire Hathaway Inc.,"34,860.00"
+L LLY.BA,Eli Lilly and Company,"29,620.00"
+T TM.BA,Toyota Motor Corporation,"21,920.00"
+W WMT.BA,Walmart Inc.,"9,650.00"
+D DJNJ3.BA,Johnson & Johnson,"2,880.00"
+S SAN.BA,"Banco Santander, S.A.","72,700.00"
+J JPM.BA,JPMorgan Chase & Co.,"33,780.00"
+V V.BA,Visa Inc.,"30,020.00"
+B BCS.BA,Barclays PLC,"39,800.00"
+O ORCL.BA,Oracle Corporation,"96,675.00"
+X XOM.BA,Exxon Mobil Corporation,"18,840.00"
+J JNJ.BA,Johnson & Johnson,"20,970.00"
+A ABBV.BA,AbbVie Inc.,"34,460.00"
+C COST.BA,Costco Wholesale Corporation,"29,380.00"
+N NFLX.BA,"Netflix, Inc.","2,902.50"
+H HD.BA,"The Home Depot, Inc.","17,300.00"
+V VOD.BA,Vodafone Group Public Limited Company,"21,190.00"
+A AMD.BA,"Advanced Micro Devices, Inc.","31,280.00"
+G GE.BA,General Electric Company,"59,875.00"
+P PG.BA,The Procter & Gamble Company,"14,440.00"
+W WFC.BA,Wells Fargo & Company,"29,360.00"
+C CVX.BA,Chevron Corporation,"15,240.00"
+C CSCO.BA,"Cisco Systems, Inc.","22,540.00"
+H HSBC.BA,HSBC Holdings plc,"61,600.00"
+K KO.BA,The Coca-Cola Company,"21,250.00"
+S SAP.BA,SAP SE,"61,400.00"
+M MRK.BA,"Merck & Co., Inc.","33,700.00"
+G GS.BA,"The Goldman Sachs Group, Inc.","110,550.00"
+L LRCX.BA,Lam Research Corporation,"5,495.00"
+C CAT.BA,Caterpillar Inc.,"46,380.00"
+I IBM.BA,International Business Machines Corporation,"30,840.00"
+A AXP.BA,American Express Company,"39,060.00"
+C CRM.BA,"Salesforce, Inc.","22,350.00"
+N NVS.BA,Novartis AG,"54,200.00"
+R RTX.BA,RTX Corporation,"56,825.00"
+A AMAT.BA,"Applied Materials, Inc.","86,450.00"
+S SHEL.BA,Shell plc,"53,300.00"
+M MCD.BA,McDonald's Corporation,"19,700.00"
+A ABT.BA,Abbott Laboratories,"48,520.00"
+Q QCOM.BA,QUALCOMM Incorporated,"25,580.00"
+I INTC.BA,Intel Corporation,"12,560.00"
+P PEP.BA,"PepsiCo, Inc.","11,810.00"
+A AMGN.BA,Amgen Inc.,"16,860.00"
+H HDB.BA,HDFC Bank Limited,"25,480.00"
+S SPGI.BA,S&P Global Inc.,"18,480.00"
+T T.BA,AT&T Inc.,"12,380.00"
+B BHP.BA,BHP Group Limited,"47,980.00"
+T TXN.BA,Texas Instruments Incorporated,"57,600.00"
+P PBR.BA,Petróleo Brasileiro S.A. - Petrobras,"18,020.00"
+V VZ.BA,Verizon Communications Inc.,"15,550.00"
+G GILD.BA,"Gilead Sciences, Inc.","46,180.00"
+P PFE.BA,Pfizer Inc.,"9,645.00"
+B BBV.BA,"Banco Bilbao Vizcaya Argentaria, S.A.","35,800.00"
+P PLTR.BA,Palantir Technologies Inc.,"90,150.00"
+A ADBE.BA,Adobe Inc.,"11,880.00"
+D DISN.BA,The Walt Disney Company,"14,610.00"
+D DE.BA,Deere & Company,"19,220.00"
+T TTE.BA,TotalEnergies SE,"32,100.00"
+R RIO.BA,Rio Tinto Group,"16,100.00"
+S SCCO.BA,Southern Copper Corporation,"122,000.00"
+M MDT.BA,Medtronic plc,"38,200.00"
+A ABEV.BA,Ambev S.A.,"11,450.00"
+H HMC.BA,"Honda Motor Co., Ltd.","45,600.00"
+H HON.BA,Honeywell International Inc.,"39,200.00"
+B BPA11.BA,Banco BTG Pactual S.A.,"15,450.00"
+I IBN.BA,ICICI Bank Limited,"48,400.00"
+L LMT.BA,Lockheed Martin Corporation,"39,480.00"
+B BMY.BA,Bristol-Myers Squibb Company,"28,820.00"
+A ADP.BA,"Automatic Data Processing, Inc.","68,125.00"
+N NEM.BA,Newmont Corporation,"54,250.00"
+M MELI.BA,"MercadoLibre, Inc.","27,640.00"
+G GSK.BA,GSK plc,"19,340.00"
+S SBUX.BA,Starbucks Corporation,"11,340.00"
+M MMC.BA,"Marsh & McLennan Companies, Inc.","17,800.00"
+N NKE.BA,"NIKE, Inc.","8,320.00"
+M MO.BA,"Altria Group, Inc.","21,370.00"
+B BP.BA,BP p.l.c.,"10,400.00"
+U USB.BA,U.S. Bancorp,"17,150.00"
+E ELP.BA,Companhia Paranaense de Energia - COPEL,"42,300.00"
+I ITUB.BA,Itaú Unibanco Holding S.A.,"11,390.00"
+A AEM.BA,Agnico Eagle Mines Limited,"46,800.00"
+H HWM.BA,Howmet Aerospace Inc.,"315,850.00"
+S SE.BA,Sea Limited,"6,400.00"
+G GM.BA,General Motors Company,"21,650.00"
+N NGG.BA,National Grid plc,"60,650.00"
+M MMM.BA,3M Company,"25,320.00"
+I ING.BA,ING Groep N.V.,"14,330.00"
+P PETR3.BA,Petróleo Brasileiro S.A. - Petrobras,"9,070.00"
+I ITUB3.BA,Itaú Unibanco Holding S.A.,"10,600.00"
+B BK.BA,The Bank of New York Mellon Corporation,"92,225.00"
+F FCX.BA,Freeport-McMoRan Inc.,"27,500.00"
+A AZN.BA,AstraZeneca PLC,"72,150.00"
+F FDX.BA,FedEx Corporation,"48,060.00"
+G GLW.BA,Corning Incorporated,"32,240.00"
+F FNMA.BA,Federal National Mortgage Association,"18,000.00"
+M META.BA,"Meta Platforms, Inc.","40,980.00"
+C COIN.BA,"Coinbase Global, Inc.","14,070.00"
+I INFY.BA,Infosys Limited,"27,840.00"
+A AMX.BA,"América Móvil, S.A.B. de C.V.","30,920.00"
+M MSI.BA,"Motorola Solutions, Inc.","29,300.00"
+V VALE3.BA,Vale S.A.,"21,400.00"
+P PCAR.BA,PACCAR Inc,"60,700.00"
+S SLB.BA,SLB N.V.,"22,590.00"
+R ROST.BA,"Ross Stores, Inc.","72,200.00"
+C CL.BA,Colgate-Palmolive Company,"41,320.00"
+V VALE.BA,Vale S.A.,"10,620.00"
+E E.BA,Eni S.p.A.,"14,160.00"
+P PYPL.BA,"PayPal Holdings, Inc.","11,250.00"
+E EA.BA,Electronic Arts Inc.,"22,350.00"
+T TIMB.BA,TIM S.A.,"30,920.00"
+T TGT.BA,Target Corporation,"6,900.00"
+C CAH.BA,"Cardinal Health, Inc.","103,675.00"
+D DEO.BA,Diageo plc,"22,140.00"
+B BIDU.BA,"Baidu, Inc.","19,640.00"
+N NU.BA,Nu Holdings Ltd.,"13,430.00"
+A AIG.BA,"American International Group, Inc.","23,750.00"
+T TEN.BA,Tenaris S.A.,"61,550.00"
+A AVGO.BA,Broadcom Inc.,"13,030.00"
+G GFI.BA,Gold Fields Limited,"69,000.00"
+A ABEV3.BA,Ambev S.A.,"3,917.50"
+E EBAY.BA,eBay Inc.,"70,150.00"
+L LVS.BA,Las Vegas Sands Corp.,"47,620.00"
+V VIV.BA,Telefônica Brasil S.A.,"18,700.00"
+G GRMN.BA,Garmin Ltd.,"108,925.00"
+J JD.BA,"JD.com, Inc.","11,370.00"
+B BBD.BA,Banco Bradesco S.A.,"5,260.00"
+K KGC.BA,Kinross Gold Corporation,"46,480.00"
+W WEGE3.BA,WEG S.A.,"13,300.00"
+H HSY.BA,The Hershey Company,"13,390.00"
+S SBS.BA,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,"74,100.00"
+N NTES.BA,"NetEase, Inc.","15,570.00"
+T TRVV.BA,"The Travelers Companies, Inc.","72,225.00"
+G GGB.BA,Gerdau S.A.,"24,090.00"
+K KMB.BA,Kimberly-Clark Corporation,"25,340.00"
+B BBDC3.BA,Banco Bradesco S.A.,"4,537.50"
+K KB.BA,KB Financial Group Inc.,"65,475.00"
+E ERIC.BA,Telefonaktiebolaget LM Ericsson (publ),"7,170.00"
+N NMR.BA,"Nomura Holdings, Inc.","13,620.00"
+B BIIB.BA,Biogen Inc.,"21,670.00"
+T TCOM.BA,Trip.com Group Limited,"59,350.00"
+F FSLR.BA,"First Solar, Inc.","20,830.00"
+P PHG.BA,Koninklijke Philips N.V.,"9,060.00"
+B BA.BA,The Boeing Company,"14,500.00"
+K KEP.BA,Korea Electric Power Corporation,"26,300.00"
+I IP.BA,International Paper Company,"16,110.00"
+P PAAS.BA,Pan American Silver Corp.,"26,980.00"
+V VRSN.BA,"VeriSign, Inc.","62,800.00"
+T TWLO.BA,Twilio Inc.,"5,720.00"
+L LYG.BA,Lloyds Banking Group plc,"4,135.00"
+V VIVT3.BA,Telefônica Brasil S.A.,"9,450.00"
+H HPQ.BA,HP Inc.,"33,400.00"
+S SID.BA,Companhia Siderúrgica Nacional,"22,230.00"
+D DOW.BA,Dow Inc.,"6,670.00"
+D DD.BA,"DuPont de Nemours, Inc.","13,390.00"
+C CAAP.BA,Corporación América Airports S.A.,"165,500.00"
+S SBSP3.BA,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,"37,340.00"
+I IFF.BA,International Flavors & Fragrances Inc.,"8,750.00"
+N NG.BA,NovaGold Resources Inc.,"61,650.00"
+M MA.BA,Mastercard Incorporated,"27,080.00"
+B BNG.BA,Bunge Global SA,"30,080.00"
+S SNAP.BA,Snap Inc.,"12,860.00"
+J JOYY.BA,JOYY Inc.,"21,280.00"
+P PKS.BA,POSCO Holdings Inc.,"26,180.00"
+H HL.BA,Hecla Mining Company,"31,980.00"
+H HAL.BA,Halliburton Company,"24,610.00"
+Y YPFD.BA,YPF Sociedad Anónima,"51,550.00"
+H HMY.BA,Harmony Gold Mining Company Limited,"31,200.00"
+P PAC.BA,"Grupo Aeroportuario del Pacífico, S.A.B. de C.V.","25,660.00"
+C CDE.BA,"Coeur Mining, Inc.","29,800.00"
+N NIO.BA,NIO Inc.,"1,832.00"
+A AEG.BA,Aegon Ltd.,"11,900.00"
+S SUZB3.BA,Suzano S.A.,"14,150.00"
+S SUZ.BA,Suzano S.A.,"14,020.00"
+T TMO.BA,Thermo Fisher Scientific Inc.,"42,960.00"
+A AAL.BA,American Airlines Group Inc.,"12,210.00"
+E EQNR.BA,EQUINOR ASA CEDAR EACH 6 REPR 1,"6,100.00"
+T TIMS3.BA,TIM S.A.,"6,240.00"
+M MFG.BA,"Mizuho Financial Group, Inc.","12,040.00"
+P PSX.BA,Phillips 66,"36,420.00"
+U UNH.BA,UnitedHealth Group Incorporated,"16,060.00"
+S SONY.BA,Sony Group Corporation,"4,820.00"
+G GGAL.BA,Grupo Financiero Galicia S.A.,"8,435.00"
+X XP.BA,XP Inc.,"6,510.00"
+A ASR.BA,"Grupo Aeroportuario del Sureste, S. A. B. de C. V.","25,040.00"
+T TJX.BA,TJX COS INC CEDAR EACH 222 REPR,"10,600.00"
+U URBN.BA,"Urban Outfitters, Inc.","64,125.00"
+B BKR.BA,Baker Hughes Company,"10,850.00"
+N NXE.BA,NexGen Energy Ltd.,"16,300.00"
+T TXR.BA,Ternium S.A.,"15,390.00"
+U UNP.BA,Union Pacific Corporation,"17,660.00"
+A ANF.BA,Abercrombie & Fitch Co.,"201,375.00"
+B BMA.BA,Banco Macro S.A.,"14,230.00"
+M MRVL.BA,"Marvell Technology, Inc.","9,120.00"
+T TECO2.BA,Telecom Argentina S.A.,"3,490.00"
+N NUE.BA,Nucor Corporation,"16,100.00"
+C CAR.BA,"Avis Budget Group, Inc.","7,675.00"
+J JCI.BA,Johnson Controls International plc,"86,025.00"
+T TGSU2.BA,Transportadora de Gas del Sur S.A.,"9,200.00"
+P PAMP.BA,Pampa Energía S.A.,"5,020.00"
+A ARM.BA,ARM HOLDINGS PLC CEDEAR EACH 27,"6,450.00"
+U UGP.BA,Ultrapar Participações S.A.,"5,870.00"
+S SPOT.BA,Spotify Technology S.A.,"29,980.00"
+B BBAR.BA,Banco BBVA Argentina S.A.,"9,170.00"
+A ARCO.BA,Arcos Dorados Holdings Inc.,"24,070.00"
+A ADI.BA,"Analog Devices, Inc.","30,300.00"
+D DHR.BA,DANAHER CORP CEDEAR EACH 54 REP,"6,715.00"
+M MIRG.BA,"Mirgor Sociedad Anónima, Comercial, Industrial, Financiera, Inmobiliaria y Agropecuaria","24,475.00"
+C CELU.BA,Celulosa Argentina S.A.,428.00
+G GLOB.BA,Globant S.A.,"5,930.00"
+A AAP.BA,"Advance Auto Parts, Inc.","4,670.00"
+T TEFO.BA,"Telefónica, S.A.",734.50
+S SNOW.BA,Snowflake Inc.,"11,480.00"
+C CEPU.BA,Central Puerto S.A.,"2,510.00"
+H HOG.BA,"Harley-Davidson, Inc.","10,770.00"
+C CSNA3.BA,Companhia Siderúrgica Nacional,"2,750.00"
+I ISRG.BA,INTUITIVE SURGICAL INC CEDEAR E,"10,120.00"
+F FMX.BA,"Fomento Económico Mexicano, S.A.B. de C.V.","25,760.00"
+T TXAR.BA,Ternium Argentina S.A.,783.00
+S SYY.BA,Sysco Corporation,"14,270.00"
+X XYZ.BA,"Block, Inc.","5,450.00"
+S SHOP.BA,Shopify Inc.,"2,350.00"
+Y YELP.BA,Yelp Inc.,"23,210.00"
+A ALUA.BA,Aluar Aluminio Argentino S.A.I.C.,980.00
+E EFX.BA,Equifax Inc.,"20,810.00"
+L LAC.BA,Lithium Americas Corp.,"8,335.00"
+T TRIP.BA,"Tripadvisor, Inc.","11,250.00"
+P PBI.BA,Pitney Bowes Inc.,"15,700.00"
+B BYMA.BA,Bolsas y Mercados Argentinos S.A.,319.75
+V VIST.BA,"Vista Energy, S.A.B. de C.V.","23,010.00"
+S SNA.BA,Snap-on Incorporated,"91,475.00"
+L LOMA.BA,Loma Negra Compañía Industrial Argentina Sociedad Anónima,"3,777.50"
+T TV.BA,"Grupo Televisa, S.A.B.","1,452.00"
+G GT.BA,GOODYEAR TIRE & RUBBER CO CEDEA,"7,015.00"
+B BPAT.BA,Banco Patagonia S.A.,"2,810.00"
+S STNE.BA,StoneCo Ltd.,"7,445.00"
+T TGNO4.BA,Transportadora de Gas del Norte S.A.,"4,430.00"
+I IRSA.BA,IRSA Inversiones y Representaciones Sociedad Anónima,"2,470.00"
+E EDN.BA,Empresa Distribuidora y Comercializadora Norte Sociedad Anónima,"2,169.00"
+B BAK.BA,Braskem S.A.,"2,210.00"
+L LAR.BA,Lithium Argentina AG,"10,570.00"
+R REGE.BA,"García Reguera Sociedad Anónima Comercial, Industrial, Financiera e Inmobiliaria","8,500.00"
+A ADGO.BA,Adecoagro S.A.,"11,980.00"
+T TRAN.BA,Compañía de Transporte de Energía Eléctrica en Alta Tensión Transener S.A.,"3,645.00"
+S SUPV.BA,Grupo Supervielle S.A.,"3,560.00"
+P PAGS.BA,PagSeguro Digital Ltd.,"4,997.50"
+M METR.BA,MetroGAS S.A.,"2,376.00"
+C CVH.BA,Cablevisión Holding S.A.,"7,490.00"
+M MOLA.BA,Molinos Agro S.A.,"25,650.00"
+C CRES.BA,"Cresud Sociedad Anónima, Comercial, Inmobiliaria, Financiera y Agropecuaria","1,865.00"
+S SAMI.BA,S.A. San Miguel A.G.I.C.I. y F.,660.00
+D DOCU.BA,"DocuSign, Inc.","4,800.00"
+C CTIO.BA,Consultatio S.A.,"2,215.00"
+C CGPA2.BA,Camuzzi Gas Pampeana S.A.,"2,630.00"
+C CAPX.BA,Capex S.A.,"4,860.00"
+H HARG.BA,Holcim (Argentina) S.A.,"2,310.00"
+M MUX.BA,McEwen Inc.,"15,280.00"
+Z ZM.BA,"Zoom Communications, Inc.","2,762.50"
+A A3.BA,A3 Mercados S.A.,"3,210.00"
+B BHIP.BA,Banco Hipotecario S.A.,503.00
+G GBAN.BA,"Naturgy BAN, S.A.","2,220.00"
+P PATA.BA,Sociedad Anónima Importadora y Exportadora de la Patagonia,"1,415.00"
+B BSBR.BA,Banco Santander (Brasil) S.A.,"9,495.00"
+W WBO.BA,Weibo Corporation,"2,745.00"
+M MOLI.BA,Molinos Rio de la Plata S.A.,"3,240.00"
+R RAGH.BA,RAGHSA Sociedad Anonima,"1,550.00"
+E ETSY.BA,"Etsy, Inc.","5,915.00"
+G GPRK.BA,GeoPark Limited,"10,990.00"
+V VALO.BA,Banco de Valores S.A.,551.00
+O ORLY.BA,OREILLY AUTOMOTIVE INC NEW CEDE,641.50
+X XROX.BA,Xerox Holdings Corporation,"3,980.00"
+L LEDE.BA,Ledesma Sociedad Anónima Agrícola Industrial,947.50
+A AVY.BA,Avery Dennison Corporation,"16,100.00"
+D DGCU2.BA,Distribuidora de Gas Cuyana S.A.,"1,970.00"
+C COME.BA,Sociedad Comercial del Plata S.A.,56.70
+I INVJ.BA,Inversora Juramento S.A.,552.00
+D DGCE.BA,Distribuidora de Gas del Centro S.A.,"2,350.00"
+A AUSO.BA,Autopistas Del Sol SA,"3,720.00"
+C CECO2.BA,Central Costanera S.A.,462.00
+G GCLA.BA,Grupo Clarín S.A.,"2,920.00"
+H HAVA.BA,Havanna Holding S.A.,"5,980.00"
+S SDA.BA,SunCar Technology Group Inc.,"1,573.00"
+R RICH.BA,Laboratorios Richmond S.A.C.I.F.,"1,925.00"
+O OEST.BA,Grupo Concesionario del Oeste S.A.,915.00
+B BIOX.BA,Bioceres Crop Solutions Corp.,"2,149.00"
+F FERR.BA,Ferrum S.A. de Cerámica y Metalurgia,29.40
+G GRIM.BA,Grimoldi S.A.,"2,630.00"
+B BOLT.BA,Boldt S.A.,44.30
+R RIGO.BA,Rigolleau S.A.,580.00
+S SEMI.BA,Molinos Juan Semino S.A.,22.85
+M MORI.BA,Morixe Hermanos S.A.C.I.,39.90
+G GAMI.BA,B-Gaming S.A.,229.50
+C CADO.BA,Carlos Casado S.A.,565.00
+A AGRO.BA,Agrometal S.A.I.,53.40
+I INTR.BA,Compañía Introductora de Buenos Aires S.A.,375.00
+F FIPL.BA,Fiplasto S.A.,240.00
+C CARC.BA,Carboclor S.A.,28.50
+G GCDI.BA,GCDI S.A.,20.35
+B BNGD.BA,Bunge Global SA,19.95
+L LONG.BA,Longvie S.A.,23.85
+R ROSE.BA,Instituto Rosenbusch S.A.,242.00
+G GARO.BA,Garovaglio y Zorraquín S.A.,208.00
+D DOME.BA,DOMEC Compañía de Artefactos Domésticos S.A.I.C.y F.,82.00
+P POLL.BA,"Polledo Sociedad Anonima, Industrial, Constructora y Financiera",310.00
+A A3D.BA,A3 MERCADOS S.A,2.17
+A AALC.BA,AMERICAN AIRLINES GROUP INC CED,7.99
+A AALD.BA,American Airlines Group Inc.,8.13
+A AAPLC.BA,APPLE INC CEDEAR(REPR 1/10 SHR),13.02
+A AAPLD.BA,Apple Inc.,13.20
+A ABBVC.BA,ABBVIE INC CEDEAR EACH 10 REPR,23.04
+A ABBVD.BA,AbbVie Inc.,22.88
+A ABEVD.BA,Ambev S.A.,7.67
+A ABNB.BA,"Airbnb, Inc.","14,060.00"
+A ABNBC.BA,AIRBNB INC CEDEAR EACH 15 REP 1,9.11
+A ABNBD.BA,"Airbnb, Inc.",9.32
+A ABTD.BA,Abbott Laboratories,33.05
+A ACN.BA,ACCENTURE PLC CEDEAR EACH 75 RE,"5,815.00"
+A ACND.BA,ACCENTURE PLC CEDEAR EACH 75 RE,3.90
+A ACWI.BA,iShares Trust - iShares MSCI ACWI ETF,"8,450.00"
+A ACWID.BA,iShares Trust - iShares MSCI ACWI ETF,5.72
+A ADBEC.BA,ADOBE INC CEDEAR EACH 22 REP 1,7.90
+A ADBED.BA,Adobe Inc.,8.03
+A ADGOD.BA,Adecoagro S.A.,7.91
+A ADID.BA,"Analog Devices, Inc.",19.45
+A AEMD.BA,Agnico Eagle Mines Limited,30.92
+A AFCIO.BA,--,"150,000.00"
+A AGROD.BA,Agrometal S.A.I.,0.03
+A AI.BA,"C3.ai, Inc.","4,187.50"
+A AID.BA,"C3.ai, Inc.",2.80
+A AIGD.BA,"American International Group, Inc.",16.42
+A AKO-B.BA,EMBOTELLADORA ANDINA SA CED EAC,"42,920.00"
+A ALAB.BA,"Astera Labs, Inc.","5,515.00"
+A ALUAC.BA,ALUAR ALUMINIO ARGENTINA SA,0.64
+A ALUAD.BA,Aluar Aluminio Argentino S.A.I.C.,0.66
+A AMATD.BA,"Applied Materials, Inc.",58.60
+A AMDC.BA,ADVANCED MICRO DEVICES INC CEDE,21.14
+A AMDD.BA,"Advanced Micro Devices, Inc.",21.00
+A AMGND.BA,Amgen Inc.,11.45
+A AMXD.BA,"América Móvil, S.A.B. de C.V.",23.00
+A AMZNC.BA,AMAZON COM INC CEDEAR EACH 144,1.72
+A AMZND.BA,"Amazon.com, Inc.",1.76
+A AN29.BA,--,"135,640.00"
+A AN29C.BA,--,88.71
+A AN29D.BA,--,90.82
+A ANFD.BA,ABERCROMBIE & FITCH CO CEDEAR E,132.00
+A ARCOD.BA,Arcos Dorados Holdings Inc.,16.00
+A ARKK.BA,ARK ETF Trust - ARK Innovation ETF,"12,320.00"
+A ARKKC.BA,ARK ETF TR CEDEAR EACH 10 REPR,8.06
+A ARKKD.BA,ARK ETF TRUST CEDEAR EACH 10 RE,8.30
+A ASML.BA,ASML Holding N.V.,"12,510.00"
+A ASMLC.BA,ASML HOLDING NV CEDEAR EACH 146,8.08
+A ASMLD.BA,ASML Holding N.V.,8.37
+A ASTS.BA,"AST SpaceMobile, Inc.","9,275.00"
+A ASTSD.BA,AST SPACEMOBILE INC CEDEAR EACH,6.27
+A AVGOC.BA,BROADCOM INC CEDEAR EACH 39 REP,8.65
+A AVGOD.BA,Broadcom Inc.,8.75
+A AXIA.BA,CENTRAIS ELET BRAS SA ELETROBRA,"58,200.00"
+A AXPC.BA,AMERICAN EXPRESS CO CEDEAR EACH,25.41
+A AXPD.BA,American Express Company,26.20
+A AZND.BA,AstraZeneca PLC,48.67
+B B-C.BA,BARRICK GOLD CORPORATION CEDEAR,23.90
+B B-D.BA,BARRICK GOLD CORPORATION CEDEAR,24.24
+B B.BA,Barrick Mining Corporation,"36,120.00"
+B BA-C.BA,Bank of America Corp,"21,580.00"
+B BA-CC.BA,BANK OF AMERICA CORPORATION CED,14.32
+B BA-CD.BA,BANK OF AMERICA CORPORATION CED,14.68
+B BABAC.BA,ALIBABA GROUP HOLDING LTD CEDEA,17.00
+B BABAD.BA,Alibaba Group Holding Limited,17.67
+B BAC.BA,BOEING CO CEDEAR EACH 6 REP 1,9.64
+B BACGC.BA,--,101.05
+B BACGD.BA,--,104.30
+B BACGO.BA,--,"156,400.00"
+B BACGX.BA,--,"159,520.00"
+B BAD.BA,The Boeing Company,9.81
+B BAF27.BA,--,105.00
+B BAKD.BA,Braskem S.A.,1.49
+B BB-D.BA,BLACKBERRY LTD CEDEAR(REPR 1/3,1.48
+B BB.BA,BlackBerry Limited,"1,935.00"
+B BBARC.BA,BANCO BBVA ARGENTINA S A,5.97
+B BBARD.BA,BANCO BBVA ARGENTINA S A,6.13
+B BBAS3.BA,Banco do Brasil S.A.,"3,120.00"
+B BBDC.BA,BANCO BRADESCO SA CEDEAR EACH R,3.51
+B BBDD.BA,Banco Bradesco S.A.,3.56
+B BBVD.BA,"Banco Bilbao Vizcaya Argentaria, S.A.",24.20
+B BC33D.BA,--,105.95
+B BDC33.BA,--,"158,710.00"
+B BF35D.BA,--,100.60
+B BF37D.BA,--,101.95
+B BGC4D.BA,--,102.00
+B BGC4O.BA,--,"151,500.00"
+B BHIPD.BA,BANCO HIPOTECAIRO SA,0.34
+B BHPD.BA,BHP GROUP LTD CEDEAR EACH REPR,32.79
+B BIDUD.BA,"Baidu, Inc.",13.20
+B BIIBD.BA,Biogen Inc.,14.50
+B BIOXD.BA,Bioceres Crop Solutions Corp.,1.44
+B BITF.BA,Bitfarms Ltd.,"22,500.00"
+B BITFD.BA,Bitfarms Ltd.,15.03
+B BKD.BA,The Bank of New York Mellon Corporation,63.00
+B BKNG.BA,BOOKING HOLDINGS INC CEDEAR EAC,"11,750.00"
+B BKNGD.BA,BOOKING HOLDINGS INC CEDEAR EAC,8.02
+B BKRD.BA,BAKER HUGHES COMPANY CEDEAR EAC,6.99
+B BMA-C.BA,BANCO MACRO S.A.,8.64
+B BMA-D.BA,BANCO MACRO S.A.,9.49
+B BMYD.BA,Bristol-Myers Squibb Company,19.30
+B BPA8C.BA,--,84.85
+B BPA8D.BA,--,87.50
+B BPB8C.BA,--,84.98
+B BPB8D.BA,--,86.60
+B BPD.BA,BP p.l.c.,6.61
+B BPOA8.BA,--,"130,100.00"
+B BPOB8.BA,--,"129,900.00"
+B BRKBC.BA,BERKSHIRE HATHAWAY INC CEDEAR E,22.89
+B BRKBD.BA,BERKSHIRE HATHAWAY INC CEDEAR E,23.42
+B BYCVD.BA,--,103.60
+B BYCXD.BA,--,101.00
+B BYMAC.BA,BOLSAS Y MERCADOS ARGENTINOS SA,0.21
+B BYMAD.BA,Bolsas y Mercados Argentinos S.A.,0.22
+C C-D.BA,CITIGROUP INC CEDEAR EA RE COM(,41.67
+C CAAPD.BA,Corporación América Airports S.A.,110.50
+C CACDD.BA,--,100.80
+C CACDO.BA,--,"149,500.00"
+C CAHD.BA,"Cardinal Health, Inc.",71.00
+C CATC.BA,CATERPILLAR INC CEDEAR EA 20 RE,30.13
+C CATD.BA,Caterpillar Inc.,31.00
+C CC.BA,CITIGROUP INC CEDEAR EACH REP 0,41.41
+C CCL.BA,CARNIVAL CORP CEDEAR EACH 3 REP,"16,510.00"
+C CCLD.BA,Carnival Corporation & plc,10.83
+C CEG.BA,Constellation Energy Corporation,"11,000.00"
+C CEGD.BA,CONSTELLATION ENERGY CORPORATIO,7.40
+C CEPUC.BA,CENTRAL PUERTO SA,1.64
+C CEPUD.BA,Central Puerto S.A.,1.68
+C CIBR.BA,FIRST TRUST EXCH TRADED FUND 2,"11,100.00"
+C CIBRD.BA,FIRST TRUST EXCH TRADED FUND 2,7.54
+C CICAD.BA,--,100.50
+C CICAO.BA,--,"150,500.00"
+C CLD.BA,Colgate-Palmolive Company,26.99
+C CLI1D.BA,--,29.30
+C CLI1O.BA,--,"44,205.00"
+C CLS.BA,Celestica Inc.,"21,600.00"
+C CLSD.BA,CELESTICA INC CEDEAR EACH  20 R,15.34
+C CO32.BA,--,"161,500.00"
+C CO32C.BA,--,106.65
+C CO32D.BA,--,108.40
+C COINC.BA,COINBASE GLOBAL INC CED EACH 2,9.38
+C COIND.BA,"Coinbase Global, Inc.",9.40
+C COMEC.BA,SOCIEDAD COMERCIAL DEL PLATA,0.04
+C COMED.BA,Sociedad Comercial del Plata S.A.,0.04
+C COSTD.BA,Costco Wholesale Corporation,19.63
+C CRE3W.BA,CRESUD S.A.C.I.F.Y.A.,"1,860.00"
+C CRESD.BA,CRESUD S.A.C.I.F.Y.A.,1.25
+C CRMC.BA,SALESFORCE INC CEDEAR EACH 18 R,14.35
+C CRMD.BA,"Salesforce, Inc.",14.98
+C CRWV.BA,"CoreWeave, Inc.","4,365.00"
+C CS48C.BA,--,106.00
+C CS48D.BA,--,106.30
+C CS48O.BA,--,"160,000.00"
+C CS49D.BA,--,103.50
+C CS49O.BA,--,"152,690.00"
+C CS50D.BA,--,101.00
+C CS50O.BA,--,"151,980.00"
+C CSCOD.BA,"Cisco Systems, Inc.",15.01
+C CVHD.BA,CABLEVISION HOLDING SA,4.99
+C CVS.BA,CVS HEALTH CORPORATION CEDEAR E,"8,265.00"
+C CVSD.BA,CVS Health Corporation,5.47
+C CVXC.BA,CHEVRON CORPORATION CEDEAR EACH,10.02
+C CVXD.BA,Chevron Corporation,10.25
+C CX.BA,Cemex SAB de CV,"18,120.00"
+D D30A6.BA,--,"144,000.00"
+D DAL.BA,DELTA AIR LINES INC CEDEAR EACH,"13,710.00"
+D DALD.BA,"Delta Air Lines, Inc.",9.17
+D DEC.BA,DEERE & CO CEDEAR EACH 40 REP 1,11.94
+D DECK.BA,Deckers Outdoor Corporation,"6,630.00"
+D DECKD.BA,DECKERS OUTDOOR CORP CEDEAR EAC,4.49
+D DED.BA,Deere & Company,12.86
+D DEOC.BA,--,14.60
+D DEOD.BA,Diageo plc,14.65
+D DHRD.BA,Danaher Corporation,4.55
+D DIA.BA,SPDR Dow Jones Industrial Average ETF Trust,"37,740.00"
+D DIAC.BA,SPDR DOW JONES INDUSTRIAL AVG E,24.73
+D DIAD.BA,SPDR DOW JONES INDUSTRIAL AVG E,25.25
+D DISNC.BA,WALT DISNEY COMPANY (THE) 12 CE,9.33
+D DISND.BA,The Walt Disney Company,9.80
+D DNC8C.BA,--,102.50
+D DNC8D.BA,--,104.55
+D DNC8O.BA,--,"156,700.00"
+D DOCUD.BA,"DocuSign, Inc.",3.23
+D DOWD.BA,Dow Inc.,4.43
+E EAD.BA,Electronic Arts Inc.,14.73
+E EBAYD.BA,eBay Inc.,46.41
+E ECL.BA,Ecolab Inc.,"7,420.00"
+E ECLD.BA,ECOLAB INC CEDEAR EACH 12 REPR,4.66
+E ECOG.BA,Ecogas Inversiones S.A.,"3,135.00"
+E ECOGC.BA,--,2.18
+E ECOGD.BA,Ecogas Inversiones S.A.,2.16
+E EDNC.BA,EMPRESA DISTR Y COMERC NORTE ED,1.45
+E EDND.BA,EMPRESA DISTR Y COMERC NORTE ED,1.45
+E EEM.BA,"iShares, Inc. - iShares MSCI Emerging Markets ETF","17,400.00"
+E EEMC.BA,ISHARES TRUST CEDEAR EACH 5 REP,11.39
+E EEMD.BA,ISHARES TRUST CEDEAR EACH 5 REP,11.66
+E EFA.BA,iShares Trust - iShares MSCI EAFE ETF,"8,310.00"
+E EFAD.BA,ISHARES TRUST CEDEAR EACH 18 RE,5.62
+E EFXD.BA,Equifax Inc.,13.50
+E ELPD.BA,Companhia Paranaense de Energia - COPEL,27.14
+E EMBJ.BA,Embraer S.A.,"108,400.00"
+E EMBJD.BA,Embraer S.A.,73.00
+E EMC1D.BA,--,102.00
+E ETHA.BA,ISHARES ETHEREUM TRUST DR ENTL,"7,205.00"
+E ETHAC.BA,ISHARES ETHEREUM TRUST DR ENTL,4.77
+E ETHAD.BA,ISHARES ETHEREUM TRUST DR ENTL,4.84
+E ETSYD.BA,"Etsy, Inc.",3.95
+E EWJ.BA,ISHARES INC CEDEAR EACH 14 REPR,"9,080.00"
+E EWJC.BA,ISHARES INC CEDEAR EACH 14 REPR,6.01
+E EWJD.BA,ISHARES INC CEDEAR EACH 14 REPR,6.07
+E EWZ.BA,"iShares, Inc. - iShares MSCI Brazil ETF","25,140.00"
+E EWZC.BA,ISHARES INC CEDEAR EACH 2 REPR,16.44
+E EWZD.BA,ISHARES INC CEDEAR 2 REPR 1 ETF,16.83
+F F.BA,Ford Motor Company,"22,150.00"
+F FC.BA,--,13.70
+F FCXD.BA,Freeport-McMoRan Inc.,18.66
+F FD.BA,Ford Motor Company,14.83
+F FDXD.BA,FedEx Corporation,31.77
+F FMXD.BA,"Fomento Económico Mexicano, S.A.B. de C.V.",19.25
+F FSLRD.BA,FIRST SOLAR INC CEDEAR EACH REP,13.83
+F FXI.BA,Banco Comafi S.A.,"12,070.00"
+F FXIC.BA,ISHARES TRUST CEDEAR,7.86
+F FXID.BA,Banco Comafi S.A.,8.07
+G GDX.BA,VanEck ETF Trust - VanEck Gold Miners ETF,"13,790.00"
+G GDXD.BA,VANECK ETF TR CEDEAR EACH 10 RE,9.30
+G GEC.BA,GENERAL ELECTRIC CO CEDEARS 8 R,40.80
+G GED.BA,General Electric Company,40.30
+G GGALC.BA,GRUPO FINANCIERO GALICIA SA,5.48
+G GGALD.BA,Grupo Financiero Galicia S.A.,5.65
+G GGBD.BA,Gerdau S.A.,15.91
+G GILDC.BA,GILEAD SCIENCES INC CEDEAR EACH,30.47
+G GILDD.BA,"Gilead Sciences, Inc.",30.70
+G GLD.BA,SPDR GOLD TRUST GDR EACH REPR 5,"12,550.00"
+G GLDC.BA,SPDR GOLD TRUST GDR EACH REPR 5,8.32
+G GLDD.BA,SPDR GOLD TRUST GDR EACH REPR 5,8.42
+G GLOBC.BA,GLOBANT SA CEDEAR EACH 18 REP 1,3.84
+G GLOBD.BA,Globant S.A.,3.98
+G GMD.BA,General Motors Company,14.67
+G GN49C.BA,--,99.75
+G GN49D.BA,--,101.75
+G GN49O.BA,--,"151,000.00"
+G GOGLC.BA,ALPHABET INC CEDEAR EACH 58 REP,5.64
+G GOGLD.BA,Alphabet Inc.,5.78
+G GPRKC.BA,GEOPARK LIMITED CEDEAR EACH 1 R,6.89
+G GPRKD.BA,GeoPark Limited,7.28
+G GSC.BA,--,73.60
+G GSD.BA,"The Goldman Sachs Group, Inc.",73.90
+G GSKD.BA,GSK plc,12.99
+G GTD.BA,GOODYEAR TIRE & RUBBER CO CEDEA,4.70
+H HALD.BA,Halliburton Company,16.34
+H HAPV3.BA,HAPVIDA PARTICIPACOES INV SA CE,"4,387.50"
+H HDD.BA,"The Home Depot, Inc.",11.50
+H HJCID.BA,--,100.90
+H HJCIO.BA,--,"151,000.00"
+H HJCJD.BA,--,105.00
+H HLD.BA,Hecla Mining Company,20.81
+H HMYD.BA,Harmony Gold Mining Company Limited,20.78
+H HOND.BA,Honeywell International Inc.,25.46
+H HOOD.BA,"Robinhood Markets, Inc.","6,130.00"
+H HOODD.BA,"Robinhood Markets, Inc.",4.12
+H HPQD.BA,HP Inc.,22.12
+H HSAT.BA,Holdsat S.A.,151.00
+H HSYD.BA,The Hershey Company,8.94
+H HUT.BA,Hut 8 Corp.,"446,950.00"
+H HUTD.BA,Hut 8 Corp.,299.50
+H HVS1D.BA,--,100.75
+H HVS1O.BA,--,"151,000.00"
+I IBB.BA,iShares Trust - iShares Biotechnology ETF,"9,760.00"
+I IBBC.BA,META PLATFORMS INC CEDEAR EACH,6.49
+I IBBD.BA,iShares Trust - iShares Biotechnology ETF,6.55
+I IBIT.BA,Banco Comafi S.A.,"7,900.00"
+I IBITC.BA,ISHARES BITCOIN TRUST ETF GDS,5.19
+I IBITD.BA,Banco Comafi S.A.,5.31
+I IBMC.BA,INTERNATIONAL BUS MACH CORP CED,19.98
+I IBMD.BA,International Business Machines Corporation,20.66
+I IEB.BA,IEB Construcciones S.A.,679.00
+I IEMG.BA,Ishares Inc.,"8,885.00"
+I IEMGD.BA,ISHARES INC CEDEAR EACH 12 REP,6.03
+I IEUR.BA,iShares Trust - iShares Core MSCI Europe ETF,"10,020.00"
+I IEURC.BA,META PLATFORMS INC CEDEAR EACH,6.62
+I IEURD.BA,iShares Trust - iShares Core MSCI Europe ETF,6.79
+I IJH.BA,ISHARES TRUST CEDEAR EACH 12 RE,"8,725.00"
+I IJHD.BA,ISHARES TRUST CEDEAR EACH 12 RE,5.89
+I INTCC.BA,INTEL CORP CEDEARS (EACH 5 REP,8.27
+I INTCD.BA,Intel Corporation,8.41
+I IPD.BA,INTERNATIONAL PAPER CO CEDEAR E,10.75
+I IREN.BA,IREN Limited,"5,970.00"
+I IREND.BA,IREN LIMITED CEDEAR EACH 44 REP,4.08
+I IRS2W.BA,IRSA INVERSIONES Y REPRESENTACI,"3,045.00"
+I IRSAD.BA,IRSA INVERSIONES Y REPRESENTACI,1.63
+I ITA.BA,ISHARES TRUST CEDEAR EACH 50 RE,"6,920.00"
+I ITAD.BA,ISHARES TRUST CEDEAR EACH 50 RE,4.53
+I ITUBD.BA,Itaú Unibanco Holding S.A.,7.68
+I IVE.BA,iShares Trust - iShares S&P 500 Value ETF,"8,295.00"
+I IVEC.BA,META PLATFORMS INC CEDEAR EACH,5.32
+I IVED.BA,ISHARES TRUST CEDEAR EACH 40 RE,5.62
+I IVW.BA,"Meta Platforms, Inc.","9,470.00"
+I IVWD.BA,ISHARES TRUST CEDEAR EACH 20 RE,6.40
+I IWM.BA,iShares Trust - iShares Russell 2000 ETF,"39,600.00"
+I IWMC.BA,ISHARES TRUST CEDEAR EACH 10 RE,25.46
+I IWMD.BA,ISHARES TRUST CEDEAR EACH 10 RE,26.46
+J JDC.BA,JD.COM INC CEDEAR EACH 2 REPR 1,7.27
+J JDD.BA,"JD.com, Inc.",7.61
+J JMIA.BA,Jumia Technologies AG,"21,970.00"
+J JMIAD.BA,Jumia Technologies AG,14.73
+J JNJC.BA,JOHNSON & JOHNSON CEDEAR EACH 1,14.00
+J JNJD.BA,Johnson & Johnson,14.12
+J JPMC.BA,JPMORGAN CHASE & CO. CEDEAR EAC,22.32
+J JPMD.BA,JPMorgan Chase & Co.,22.70
+K KMBC.BA,KIMBERLY CLARK CORP CEDEAR EACH,16.90
+K KMBD.BA,Kimberly-Clark Corporation,17.17
+K KOC.BA,COCA-COLA CO CEDEARS EACH 5 REP,13.84
+K KOD.BA,The Coca-Cola Company,14.20
+K KOFM.BA,"Coca-Cola FEMSA, S.A.B. de C.V.","72,500.00"
+L LACD.BA,Lithium Americas Corp.,5.62
+L LARD.BA,Lithium Argentina AG,7.53
+L LLYC.BA,ELI LILLY AND COMPANY CEDEAR EA,19.98
+L LLYD.BA,Eli Lilly and Company,19.90
+L LMTC.BA,LOCKHEED MARTIN CORP CEDEAR EAC,26.46
+L LMTD.BA,Lockheed Martin Corporation,26.50
+L LND.BA,Banco Comafi S.A.,"5,605.00"
+L LOC5D.BA,--,105.65
+L LOC5O.BA,--,"159,780.00"
+L LOMAC.BA,LOMA NEGRA CIA IND ARGENTINA SA,2.63
+L LOMAD.BA,Loma Negra Compañía Industrial Argentina Sociedad Anónima,2.54
+L LRCXC.BA,LAM RESEARCH CORP CED EACH 20 R,3.44
+L LRCXD.BA,Lam Research Corporation,3.68
+L LREN3.BA,LOJAS RENNER SA CEDEAR EACH 1 R,"3,747.50"
+M M30A6.BA,--,103.80
+M M31G6.BA,--,105.76
+M MAC.BA,MASTERCARD INCORPORATED CEDEAR,17.64
+M MAD.BA,Mastercard Incorporated,18.21
+M MCC2D.BA,--,98.00
+M MCC2O.BA,--,"144,160.00"
+M MCDC.BA,MCDONALD'S CORPORATION CEDEAR E,12.69
+M MCDD.BA,McDonald's Corporation,13.19
+M MDLZ.BA,MONDELEZ INTL INC CEDEAR EACH 1,"5,490.00"
+M MDLZC.BA,--,3.65
+M MDLZD.BA,MONDELEZ INTL INC CEDEAR EACH 1,3.67
+M MELIC.BA,MERCADOLIBRE INC CEDEAR EACH 60,18.17
+M MELID.BA,"MercadoLibre, Inc.",18.53
+M METAC.BA,META PLATFORMS INC CEDEAR EA 24,26.93
+M METAD.BA,"Meta Platforms, Inc.",27.44
+M METRC.BA,METROGAS SA,1.53
+M METRD.BA,METROGAS SA,1.60
+M MGLU3.BA,MAGAZINE LUIZA SA CEDEAR EACH 1,"2,675.00"
+M MIC3D.BA,--,101.50
+M MIC3O.BA,--,"150,900.00"
+M MMMD.BA,3M Company,16.90
+M MOC.BA,ALTRIA GROUP INC CEDEARS EACH 4,13.96
+M MOD.BA,"Altria Group, Inc.",14.33
+M MOLID.BA,Molinos Rio de la Plata S.A.,2.22
+M MOS.BA,The Mosaic Company,"8,150.00"
+M MOSD.BA,The Mosaic Company,5.13
+M MRKC.BA,--,22.24
+M MRKD.BA,"Merck & Co., Inc.",22.70
+M MRNA.BA,MODERNA INC CEDEAR EACH 19 REP,"2,757.50"
+M MRNAD.BA,MODERNA INC CEDEAR EACH 19 REP,1.85
+M MRVLD.BA,MARVELL TECHNOLOGY INC CEDEAR E,6.19
+M MSFTC.BA,MICROSOFT CORP CEDEAR EACH 30 R,16.93
+M MSFTD.BA,Microsoft Corporation,16.36
+M MSTR.BA,Strategy Inc,"13,020.00"
+M MSTRC.BA,MICROSTRATEGY CEDEAR EACH 20 RE,8.04
+M MSTRD.BA,Strategy Inc,8.71
+M MU.BA,"Micron Technology, Inc.","100,100.00"
+M MUC.BA,MICRON TECHNOLOGY INC CEDEAR EA,68.50
+M MUD.BA,"Micron Technology, Inc.",67.80
+M MUFG.BA,"Mitsubishi UFJ Financial Group, Inc.","25,640.00"
+M MUFGD.BA,"Mitsubishi UFJ Financial Group, Inc.",17.00
+M MUXD.BA,McEwen Inc.,10.24
+N NATU3.BA,Natura &Co Holding SA,"2,110.00"
+N NEMD.BA,Newmont Corporation,38.00
+N NFLXC.BA,NETFLIX INC CEDEAR EACH 16 REP,1.90
+N NFLXD.BA,"Netflix, Inc.",1.96
+N NIOC.BA,NIO INC CEDEAR EACH 4 REP 1 ADR,1.25
+N NIOD.BA,NIO Inc.,1.23
+N NKEC.BA,NIKE INC CEDEAR EACH 12 REP 1 C,5.42
+N NKED.BA,"NIKE, Inc.",5.55
+N NOKA.BA,Nokia Oyj,"9,900.00"
+N NOW.BA,"ServiceNow, Inc.","1,305.00"
+N NOWD.BA,SERVICENOW INC CEDEAR EACH 172,0.90
+N NPCCC.BA,--,105.00
+N NPCCD.BA,--,106.15
+N NPCCO.BA,--,"158,970.00"
+N NTESD.BA,"NetEase, Inc.",10.30
+N NUC.BA,NU HOLDINGS LTD CEDEAR EACH 2 R,8.80
+N NUD.BA,Nu Holdings Ltd.,9.00
+N NVDAC.BA,NVIDIA CORP CEDEAR EACH 24 REP,7.70
+N NVDAD.BA,NVIDIA Corporation,7.90
+M MU.BA,"Micron Technology, Inc.","100,100.00"
+M MUC.BA,MICRON TECHNOLOGY INC CEDEAR EA,68.50
+M MUD.BA,"Micron Technology, Inc.",67.80
+M MUFG.BA,"Mitsubishi UFJ Financial Group, Inc.","25,640.00"
+M MUFGD.BA,"Mitsubishi UFJ Financial Group, Inc.",17.00
+M MUXD.BA,McEwen Inc.,10.24
+N NATU3.BA,Natura &Co Holding SA,"2,110.00"
+N NEMD.BA,Newmont Corporation,38.00
+N NFLXC.BA,NETFLIX INC CEDEAR EACH 16 REP,1.90
+N NFLXD.BA,"Netflix, Inc.",1.96
+N NIOC.BA,NIO INC CEDEAR EACH 4 REP 1 ADR,1.25
+N NIOD.BA,NIO Inc.,1.23
+N NKEC.BA,NIKE INC CEDEAR EACH 12 REP 1 C,5.42
+N NKED.BA,"NIKE, Inc.",5.55
+N NOKA.BA,Nokia Oyj,"9,900.00"
+N NOW.BA,"ServiceNow, Inc.","1,305.00"
+N NOWD.BA,SERVICENOW INC CEDEAR EACH 172,0.90
+N NPCCC.BA,--,105.00
+N NPCCD.BA,--,106.15
+N NPCCO.BA,--,"158,970.00"
+N NTESD.BA,"NetEase, Inc.",10.30
+N NUC.BA,NU HOLDINGS LTD CEDEAR EACH 2 R,8.80
+N NUD.BA,Nu Holdings Ltd.,9.00
+N NVDAC.BA,NVIDIA CORP CEDEAR EACH 24 REP,7.70
+N NVDAD.BA,NVIDIA Corporation,7.90

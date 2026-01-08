@@ -1,0 +1,39 @@
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.whl
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# MacOS
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python test cache
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*.png
+.vscode/
