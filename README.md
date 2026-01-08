@@ -1,56 +1,39 @@
-Equity Finance Crawler
+## Finance Equity Screener Crawler
 
-Descrição
-----------
-Este projeto é um crawler Python desenvolvido para coletar informações de ações do Yahoo Finance Screener. 
-O sistema permite buscar ações por região (ex: Argentina) e extrair os seguintes dados de cada ação:
+Este projeto implementa um crawler em Python para extração de dados do Yahoo Finance Equity Screener. A solução foi desenvolvida utilizando Selenium WebDriver para lidar com páginas com carregamento dinâmico via JavaScript.
 
-- symbol: símbolo da ação
-- name: nome completo da empresa
-- price: preço atual da ação
+O objetivo principal é coletar dados de ações filtradas por região (por exemplo, Argentina), estruturando as informações em um DataFrame e permitindo a exportação dos resultados para arquivos CSV.
 
-O projeto foi estruturado de forma modular, com suporte a logs, tratamento de erros e testes unitários, garantindo maior confiabilidade e facilidade de manutenção.
+Estrutura do Projeto
 
-Funcionalidades
----------------
-- Busca por região diretamente na URL ou via filtro
-- Coleta de dados em múltiplas páginas automaticamente
-- Logger profissional que salva registros em arquivo e exibe no console
-- Estrutura modular para facilitar futuras implementações
-- Testes unitários para garantir que o crawler funcione conforme esperado
+src/
+- crawler.py
+- driver.py
+- parser_html.py
+- logger_config.py
 
-Como Usar
-----------
-1. Crie e ative um ambiente virtual:
+tests/
+- test_crawler.py
+- output/
 
-Mac/Linux:
-python -m venv .venv
-source .venv/bin/activate
+requirements.txt <br>
+config.py <br>
+main.py <br>
+README.txt
 
-Windows:
-python -m venv .venv
-.venv\Scripts\activate
+====================================================================
 
-2. Instale as dependências:
+Inicialização <br>
+pip install -r requirements.txt  <br>
 
-pip install -r requirements.txt
+Testes Unitários <br>
+python -m unittest discover tests  <br>
 
-3. Execute o crawler:
+Execução <br>
+python main.py 
 
-python main.py
+====================================================================
 
-Os resultados serão salvos em `data` e os logs em `logs/blogger.log`.
+Autor
 
-Exemplo de Saída (Argentina)
-----------------------------
-"symbol","name","price"
-"AMX.BA","América Móvil, S.A.B. de C.V.","2089.00"
-"NOKA.BA","Nokia Corporation","557.50"
-
-Testes Unitários
-----------------
-Para garantir que o crawler está funcionando corretamente, foi criado um conjunto de testes unitários.
-
-Executar todos os testes:
-
-python -m unittest discover tests
+Victor Tavares
