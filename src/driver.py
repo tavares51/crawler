@@ -26,7 +26,7 @@ class WebDriver:
 
         self.wait = WebDriverWait(self.driver, 10)
 
-    def fetch_page(self):
+    def fetch_page(self) -> str:
         return self.driver.page_source
 
     def apply_region_filter(self, region: str):
@@ -66,5 +66,6 @@ class WebDriver:
             time.sleep(5)
 
     def close(self):
-        self.driver.quit()
-        logger.info("ChromeDriver closed.")
+        if self.driver:
+            self.driver.quit()
+            logger.info("ChromeDriver closed.")
